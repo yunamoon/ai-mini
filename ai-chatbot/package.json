@@ -1,0 +1,30 @@
+{
+  "name": "my-dev-assistant",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "mock:db": "json-server --watch mocks/db.json --routes mocks/routes.json --port 4001"
+  },
+  "dependencies": {
+    "firebase-admin": "^12.7.0",
+    "next": "^14.2.0",
+    "openai": "^4.70.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "@types/react": "^18.3.13",
+    "@types/react-dom": "^18.3.1",
+    "json-server": "^1.0.0-beta.3",
+    "typescript": "^5.7.2",
+    "vitest": "^2.1.8"
+  }
+}

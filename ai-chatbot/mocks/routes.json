@@ -1,0 +1,5 @@
+{
+  "/api/conversations": "/conversations",
+  "/api/messages": "/messages",
+  "/api/usageLogs": "/usageLogs"
+}
