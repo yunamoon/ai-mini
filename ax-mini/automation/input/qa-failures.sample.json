@@ -1,0 +1,13 @@
+[
+  {
+    "summary": "업무 등록 후 칸반 반영 지연",
+    "severity": "high",
+    "reproSteps": ["캘린더 날짜 선택", "업무 등록", "칸반 확인"],
+    "expected": "즉시 반영",
+    "actual": "약 2초 지연",
+    "environment": "local",
+    "errorCode": "TASK-101",
+    "stackHash": "abc123",
+    "attachments": ["screenshots/task-delay.png"]
+  }
+]

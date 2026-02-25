@@ -1,0 +1,12 @@
+{
+  "baseline": {
+    "calendarClickMs": 80,
+    "createTaskReflectMs": 110,
+    "statusChangeReflectMs": 90
+  },
+  "current": {
+    "calendarClickMs": 96,
+    "createTaskReflectMs": 155,
+    "statusChangeReflectMs": 98
+  }
+}
